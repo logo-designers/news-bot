@@ -1,13 +1,5 @@
 {
  "seen": {
-  "https://www.walla.co.il/news/breaking-news/383962825": "2026-11-24T06:06:49.943046+00:00",
-  "https://www.bhol.co.il/news/1745433": "2026-11-24T06:06:49.943046+00:00",
-  "https://www.bhol.co.il/news/1745435": "2026-11-24T06:06:49.943046+00:00",
-  "https://www.bizportal.co.il/takdin/news/article/20049854": "2026-11-24T06:06:49.943046+00:00",
-  "https://www.bizportal.co.il/globalmarkets/news/article/20049851": "2026-11-24T06:06:49.943046+00:00",
-  "https://vremya-bir.ru/2026/11/24/seriya-iz-4-tolchkov-stali-izvestny-podrobnosti-zemletryaseniya-v-eao/": "2026-11-24T06:06:49.943046+00:00",
-  "CBMiogFBVV95cUxNbzhVTldjLS1GdDBYazNYc2xqcFJDaHFuaThnTWNQMkFMS3FpeUhXdC1iVjhZMnBUVm0xeEhBVUhfZXJGS3F1a1VMN0c1QUxFdEp1b0lKLXlIbnFrNXU0ektBTHdjeU53Zk80YnoxQndDa2J5bHQycWZjc2ExYmNEWVotTTFJM2llZkN0S3h3dWI2aHhEQmEwVTJXM0tFZ2V0X2fSAaIBQVVfeXFMTmFRVlY2dndyOC1MLUd5TnJSMDM0ZDVDYk5GYXMwR2JrQ3ExRkgyTWRpYXp0VERUTE84bzRLcnM0QTVrNHZKOVZvWi1IOWFwQUdSNWhEX0NTdUdUTU14aWJrT1c4Y3haMWpTZ1ZJdjV2eTVIdjdPU3hxMFZVUnJrckFvTlB5YV80NERkRVI5S2xqb0UtUVlvQ09FQjgwOHI3TE5n": "2026-11-24T06:06:49.943046+00:00",
-  "https://www.bhol.co.il/news/1745342": "2026-11-24T06:06:49.943046+00:00",
   "https://www.jdn.co.il/j_world/2770905/": "2026-11-24T17:52:56.174223+00:00",
   "https://www.bizportal.co.il/takdin/news/article/20049937": "2026-11-24T17:52:56.174223+00:00",
   "https://www.bizportal.co.il/globalmarkets/news/article/20049981": "2026-11-24T17:52:56.174223+00:00",
@@ -1164,11 +1156,28 @@
   "https://www.inn.co.il/news/713970": "2026-12-24T03:23:21.328958+00:00",
   "https://www.emess.co.il/radio/1988963": "2026-12-24T03:23:21.328958+00:00",
   "https://ch10.co.il/news/1122576/": "2026-12-24T03:23:21.328958+00:00",
-  "https://ua.news/ru/dovkolo-svitu/evreiska-gromada-zaporizhzhia-v-ukrayini-gotuie-ekstrenu-evakuatsiiu-jerusalem-post": "2026-12-24T03:23:21.328958+00:00"
+  "https://ua.news/ru/dovkolo-svitu/evreiska-gromada-zaporizhzhia-v-ukrayini-gotuie-ekstrenu-evakuatsiiu-jerusalem-post": "2026-12-24T03:23:21.328958+00:00",
+  "https://jewishnews.com.ua/polityka/posolstvo-ukrainy-v-izraili-zaklykalo-zvilnyty-chotyroh-tsyvilnyh-ukrainok": "2026-12-24T11:37:16.439543+00:00",
+  "https://jewishnews.com.ua/polityka/izrayil-peredaye-ukrittya-sumshchini-ta-gromadam-kiyivshchini": "2026-12-24T11:37:16.439543+00:00",
+  "https://jewishnews.com.ua/zhyttia-hromad/v-akko-vidbuvsia-shabaton-ievreiskoi-hromady-mariupolia": "2026-12-24T11:37:16.439543+00:00",
+  "https://jewishnews.com.ua/suspilstvo/zapovidnyk-babyn-yar-prodovzhyt-otsyfrovuvaty-kolektsiyu-illi-levitasa-u-2027-rotsi": "2026-12-24T11:37:16.439543+00:00",
+  "https://www.ynet.co.il/digital/technews/article/sks00ur5b7g": "2026-12-24T11:37:16.439543+00:00",
+  "https://col.org.il/news/185180": "2026-12-24T11:37:16.439543+00:00",
+  "https://chabad.info/news/1555642/": "2026-12-24T11:37:16.439543+00:00",
+  "https://www.hidabroot.org/article/1231107": "2026-12-24T11:37:16.439543+00:00",
+  "https://vremya-bir.ru/2026/12/24/orvi-ne-otstupaet-v-eao-prodolzhaet-rasti-zabolevaemost/": "2026-12-24T11:37:16.439543+00:00",
+  "CBMiREFVX3lxTFBKZ1kxNDVMQVlYNnA4YzFTdWdBSHlrTk5GdzBmNzBRaDdRTTVnSU5WRzdFYy16MkhPVXZ1dDN5RTE5bFQ0": "2026-12-24T11:37:16.439543+00:00",
+  "CBMilgFBVV95cUxNeFdEVUEyamowTHFjUk5GdTQydXcxLXd0bzlXZEt0STlPanBlZERrS0t0bl9vSGpyaHlqa2VPSUNYSENwbGJPQzViOWRDWENMcDl0QlQ4Z3R4MkpSNkg0UnZTSHd2eU1NZHA2WFZYcVhMYWp6alZodXdZaUdNSUptOHpUU2dheUhheDNSMHJBd1NQSkVwV1E": "2026-12-24T11:37:16.439543+00:00",
+  "CBMiggFBVV95cUxQeW1ycmpXSHoySTFaZllEYTFYSnFialpWdnRjcU5MdFVjeVlNWEJ3X1loUG5kcHVRYkF5clROUk5DeUZXMWhqLUo3RDlyUXoxTy1pX3lSczRKNkd6blhMV1Vma0M3SXk5aXJMOWZSZzZnbFhyc0NERTVHcmRJQXBzaTNB": "2026-12-24T11:37:16.439543+00:00",
+  "CBMibEFVX3lxTE0takw3cG1FQ0diaVRkTXF1MGdCYldPOE51MkVhOVVkbEctaUxJQ093UjJuSkNsNko0UzVjT0VoekxqQkg0SUt1bG01aEkwMHBNRHdxb24tY3JVdlppXzFoYjdWNGdHNEFpMzJxWA": "2026-12-24T11:37:16.439543+00:00",
+  "CBMikAFBVV95cUxPNEJCelZab053NWh6WURCS0ZSd2l5ODNTQ0h2NUR3cEpnS1ZKdTU0WVJpYUZ3Z1VPT05IRXZWY1pxWmVDWkJZOWF4aFBjRk55ZUJnYnc4RmlDNjc1RTBGS050M3Z3VjFUeUJPSnlRV2pWbExWWmVhaDd5cS0wa2FFRTNEdmFRN1NLY1lNckphMXg": "2026-12-24T11:37:16.439543+00:00",
+  "CBMipwFBVV95cUxNUTFQY05EeWJuQXU5Y0VEZ3hidWRFU3F0N3RrODBjX3RMa3RpWWktS21zV1JfdFRrWGhIek5DcTZhUmdKWHJzWVdaNnJGNEVGeEFDSXlEa29KYVFmSUYyMmwyT3ZKVi1Lb3JlNWlrZDZWQktadFl6cXdZSjNRWnNLb2hWR2FqVDlFUUw2b3lPNGx3Q0pfYnhieUZSdk9OOGtraFI1TDN5Z9IBrAFBVV95cUxNRWNWWTJJOV84Z2pHdzlyQnNOTEVLMThtekpLR18xOVF2TlpKczlIcG0xVDZZS3RYbEdma2pnNmZ2V1JOamw1NWlvLUw5SHp4aTNRcXdWT3JMMml4cFlnQWE4UEc2MDRpSDhXYXo4WjltSU1qZTF5OExMbWxObnNvYzlQSkJ5bncyRWRtOTVac3hFR2lxR3FhdU9NZW56THl6MFFFNjMyV2JfRUxC": "2026-12-24T11:37:16.439543+00:00",
+  "https://www.jdn.co.il/?p=2792973": "2026-12-24T11:37:16.439543+00:00",
+  "https://www.jdn.co.il/?p=2793014": "2026-12-24T11:37:16.439543+00:00",
+  "https://lb.ua/society/2026/12/24/790484_zlamaniy_dres-kod_natsiyi_yak.html": "2026-12-24T11:37:16.439543+00:00",
+  "https://ua.news/ua/dovkolo-svitu/evreiska-gromada-zaporizhzhia-v-ukrayini-gotuie-ekstrenu-evakuatsiiu-jerusalem-post": "2026-12-24T11:37:16.439543+00:00"
  },
  "recent_titles": [
-  "בצל המלחמה: שליחי חב\"ד באוקראינה נערכים למבצע חנוכה נרחב",
-  "היערכות באומן לקראת שבת חנוכה בצל קור קיצוני והפסקות חשמל",
   "יוסף זיסלס, ממנהיגי יהדות אוקראינה והדיסידנטים, חגג יום הולדת 80",
   "הקהילות היהודיות באוקראינה נערכות לחגיגת חнука בחודש דצמבר 2026",
   "רחפנים שימשו להעברת חנוכיות לחיילים יהודים בקו החזית באוקראינה",
@@ -1206,7 +1215,9 @@
   "הישג לתלמיד הלימודים היהודיים בקאמיאנְסקה בתחרות לשון",
   "ויניצה: מרכז 'חסד אמונה' מקדם תרבות יהודית באמצעות הקרנות סרטים וסיורים",
   "מרכז באבי יאר השלים דיגיטציה של אלפי תצלומי היסטוריה",
-  "מבצע חילוץ דחוף ליהודי זפוריז'יה על רקע הפגזות קשות"
+  "מבצע חילוץ דחוף ליהודי זפוריז'יה על רקע הפגזות קשות",
+  "הפסקת האש באוקראינה: נמשכים המאמצים לחילוץ יהודי זפוריז'יה",
+  "הקהילה היהודית בזפוריז'יה נערכת לפינוי דחוף עקב ההפגזות"
  ],
  "fails": {
   "CBMiswFBVV95cUxOVHVkdFd5NGNOZUZmNXE3ZktnZHB4TUxMQW1jN25rOEtfT1YyQ1JLTVJyNzNGNjAyLWF1SkZFQmthRmd0S2IwbkNNMnpMeVFPOFFCaDdyMXlheU9scjlOQThyYXpZSklKZ2haLTg3WUk0OEM4N0NjN0xxbmcxRTdNejlnOTNiNUVwQ0tBSTEzeTh6cmx0VHN6TTZzUkVFdXZoR2p3OWJRejhKZFJRbTM0Um55TQ": 1,
@@ -1278,7 +1289,8 @@
   "CBMi3gFBVV95cUxNNVplQlBJZWVJX2p3ZmpZR2pTR2NibzZ3ZWFEV0tPUkEtX0lOdjlfeUVGSXpqcDAwRkY2TUd0d3B6eHQzU1FNMG5qY0FzTTZsc3NQOS1nUWJfdmV3OGhuSnpWUlZteU5DU0wxMG0xaERIMGt1UzhsVUJQYk5vWjFORWlhc25YcGNxeHJlMVIzcC13ZE1jQzk4OW9Cc045VjlsUFV3eHd2VTVmWDVhZ2F0cTllZ1VCaXVTYmp4V2FueE1iemdxR1o0YzY1d3dBR1haU3RiOU4wX0ZoRkRxS3c": 2,
   "CBMisgFBVV95cUxQSzN1SzQ3eGZsczBnX0JhSVNGanpYTmtEdE81TjA2REFCVnlZOXRvZmdmQWFCSTF1SDk5VUdlbTFjX2JsQjJVdmVmXzd4elA3N1JZb3Jnc3FQbkVSS0tJNDJKdWFfS0NOVmZGYW81Vk1yN0JYQWpmaUhOVnlwMXdpOGxMT1VjR3Z2ZS00VjlrbVZWV1F0eDNKdTAzcEE4X2haQ1JuRVpSS0VTOVFoUzhaREJR": 1,
   "CBMipAFBVV95cUxNVGcxdDhNcWIwR0FSZEtSYjYzbWxEVEUzY24wMjRIZkxVeGZPbXJrQ3Z0bXZxS1VtZVFJVFR1QWdXNTRGNVgxbjdaTjNkNDdWcDBTam5veVdjaDlTaVV6ZERZUllkN0tZOUNMYTFOMU5TQ0FzTEl5NXk3UlljX1NvUUJmSUhpb1RETkdMNkVMYkI1YmFmdWpGNnNHVDNjV1d6ejlaS9IBqgFBVV95cUxNcTdRaEZNbS1LN0t6bVlqSFA0RFA1VUFKWnRseWJpTFBrUHQ4ZEVrQlJiR3o3VnppSXgyN011WGY5aFNEdW9HTWRCdV9Gems3MzBNZXljM1F4a1l0WUpTR1ZZX0ZrSk1KamJxeHUtUDhGU0hSSHF2X3RydnRJc1AzTTJVM01vclEzTzRIcWFydjdWTE51S1lIRS1aVkxOc2lLdlJKb2ZneHlGdw": 1,
-  "https://www.c14.co.il/article/2002803": 2
+  "https://www.c14.co.il/article/2002803": 2,
+  "https://www.9tv.co.il/item/315594": 1
  },
  "alerts": {},
  "heartbeat": "2026-12-24"

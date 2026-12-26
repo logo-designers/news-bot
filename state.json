@@ -1,12 +1,5 @@
 {
  "seen": {
-  "https://www.bhol.co.il/news/1745573": "2026-11-26T05:08:20.152026+00:00",
-  "https://www.kan.org.il/content/kan-news/newstv/p-963853/s2/1123385/": "2026-11-26T05:08:20.152026+00:00",
-  "https://kyiv24.news/news/na-podoli-vstanovyly-informaczijni-stendy-pro-istoriyu-virmenskoyi-gromady-kyyeva": "2026-11-26T05:08:20.152026+00:00",
-  "https://decentralization.ua/news/21377": "2026-11-26T05:08:20.152026+00:00",
-  "CBMiYEFVX3lxTE9xRWJqQ3FDLTFBUlY3VkZsUXFLMlZoX1J1ZFRoODNOTThoeGU1aExQV0NGbFdJOGpWMmQ3N2QwVTRibk9wNDY0emVKdDhmWHd0VHFuYXZJazJkZ29fLWY0OA": "2026-11-26T05:08:20.152026+00:00",
-  "CBMiakFVX3lxTE5NaWY1cXN6QW93aXRNLVp4SjBEMHFFbHJLWk9HRVZrWDJjSEF1R0p0OF85WkJDck1tUmNiUkExdXc3U2RVZmsyZ3h3ajlJdkt0Vmhtczl2UWJ2dkpZVWR2R0JOYzZkczdSUlE": "2026-11-26T05:08:20.152026+00:00",
-  "CBMiSEFVX3lxTE1YNGc1di1tcDJCcW1BZ1FvaUlKQlFabGdzcmE1OVlJV2RsRko5Z01IdzYyenAtUFlOMms5WkZhbXUtdkdJaG1NNw": "2026-11-26T05:08:20.152026+00:00",
   "https://www.news-israel.net/2026/11/25/%d7%94%d7%a0%d7%aa%d7%95%d7%9f-%d7%a9%d7%a4%d7%95%d7%98%d7%99%d7%9f-%d7%9e%d7%a1%d7%aa%d7%99%d7%a8-%d7%9b%d6%be700-%d7%90%d7%9c%d7%a3-%d7%97%d7%99%d7%99%d7%9c%d7%99%d7%9d-%d7%a8%d7%95%d7%a1%d7%99/": "2026-11-26T15:23:58.244871+00:00",
   "https://www.bizportal.co.il/realestates/news/article/20050268": "2026-11-26T15:23:58.244871+00:00",
   "https://www.bizportal.co.il/Insurance/news/article/20050298": "2026-11-26T15:23:58.244871+00:00",
@@ -1256,10 +1249,22 @@
   "https://glavcom.ua/country/incidents/jevrejska-hromada-zaporizhzhja-oholosila-pro-timchasovij-perejizd-cherez-obstrili-1164770.html": "2026-12-26T00:09:32.388507+00:00",
   "https://d1.ua/yevrejska-gromada-zaporizhzhya-gotuye-nevidkladnu-evakuatsiyu-do-dnipra-cherez-posylennya-rosijskyh-obstriliv": "2026-12-26T00:09:32.388507+00:00",
   "https://zmina.info/news/cherez-rosijski-obstrily-yevrejska-gromada-zaporizhzhya-gotuyetsya-do-evakuacziyi-sered-ohochyh-vyyihaty-lyudy-yaki-perezhyly-golokost/": "2026-12-26T00:09:32.388507+00:00",
-  "https://omega.lviv.ua/yevrejska-gromada-zaporizhzhya-gotuye-evakuacziyu-do-dnipra/": "2026-12-26T00:09:32.388507+00:00"
+  "https://omega.lviv.ua/yevrejska-gromada-zaporizhzhya-gotuye-evakuacziyu-do-dnipra/": "2026-12-26T00:09:32.388507+00:00",
+  "https://racurs.ua/n219092-rossiyskie-milliardery-prognoziruut-chto-voyna-protiv-ukrainy-prodlitsya-esche-dva-goda.html": "2026-12-26T06:04:43.728120+00:00",
+  "https://racurs.ua/ua/n219104-rubio-peregovori-pro-mir-v-ukrayini-ne-prosunulisya-storoni.html": "2026-12-26T06:04:43.728120+00:00",
+  "CBMiTEFVX3lxTE5jMEFNM3U2T2M2a2tCSFhZMHBBcjlQT29wak94TmNpWVlWMU1INzRqXzdySF9kdEtxLVg1ZDRLdjYySXNaUUpZZUI5ZlM": "2026-12-26T06:04:43.728120+00:00",
+  "CBMipwFBVV95cUxNRXh3YVNucHpJSmxHZG5Xa2lma09yOUdVS1lLcDFqVlVPdDFHbXhsOG5ZX2NwS3VkUHNURXN3WVVZbGl4bzY2d25fbHEteEZNTXRjRnVYSTRNYWRsNmhJSlhsd2FQVS12ejBqWC1OMlJjSldJZDJ0QnZDNFBrdkQzZ3ROYmplcXlHTEtWanIyeEE3WFdWNjVZY056bmZubVB2RlRtbUpCMA": "2026-12-26T06:04:43.728120+00:00",
+  "CBMirwFBVV95cUxOM3BsUmc1QXF6c2JqOG11cXZjTWtFMVN1NlNMYkZPbjdQd3BvaFprZmdVdWFDMUVXSXdhd0FKQnMzdEN1N0dOZGhRdFF0WTdIeEdvcE5Hd0RlZEwyMVBLdldOUW9jeGVzYnRiTUEyOWs2ckRfSmtWcDRIUXNNazlZN1hyRDV4TmFMOUU2TEFPQURSMWhWM0I2ZWd6WjlfU2UzaWRwZ05pMXB1d1k5NlBB": "2026-12-26T06:04:43.728120+00:00",
+  "CBMipwFBVV95cUxQY2VnQTV5UkV5UTlHTjRoRzUwc3M1VE95bnNrSG5vV1JkNkZhTndDVW9yNHdHNlVqOGYwNmhXRWZRdVpmdVFxd3RwYi1uaVFTZ1ZHWG1pM1hyZm5TLVZVRlptZFVSQUxPd0tKMjNQT25oazEzRVN3NmhwbnpSYUUxdl91VEp0aXFKbXJsS0dSN2RnQWo1T3Q3ZXE4ZVNWSWo5eklfOXZOaw": "2026-12-26T06:04:43.728120+00:00",
+  "CBMiwwFBVV95cUxQOTNkM01kYzF3YXFhVXA1UTZvX1dJY1BqRE0tZm1rNWtDUDVwVU1YNzIwcG04TWxpM2NNcDFtc2xTTUVjc0hXbWxlSzlReGpKbmdsOXBUbkxPQ1lESlJySXdGc2RqTmdxMl95cHVDV3FlQWQwTkxNZFZCSjEyUFdOU0RVMzZYNkVXTnZsUVllZldYSV96OUh5b0JfT0lqZXV2Rll2VFUwenlnLTRSVHZEN2hGZjVKRjdvWHdCZlNMRnFVd2c": "2026-12-26T06:04:43.728120+00:00",
+  "CBMivwFBVV95cUxONUhhZzY1YnFrN0Mxb0JBbEduTC03b3pxN2g2YXJkc3QxcVpVbWp3T05YZHNnczVvd3Zpb1lRSUdKVG9YcXNCaEN6WHIxQmdVOXlMcVFLcnF6dWhNWDdBOWxNZm1JcjF0NVRlUkloVW1rbkFMNkdDR2VWMTJUOWl4LVQzX3ZTTGZCVU5WZzFNYngtRjJ5Z1V3TFpzemQ3Q3Z0aXBFQkc3aGhmODB1ekUyVDZSc3FKNk9PTjhLT3Y1UQ": "2026-12-26T06:04:43.728120+00:00",
+  "CBMinAFBVV95cUxNbVptYlROajdkYTh4eFNlenZOeXJwV2hVUWppaEpHMTh2STZFVlRDVmRhS3dZLTI5QUlYaF92RE9qYUk1SDR4czNRS3g1aUxKVHlQeUJyUGZhRFdVOUhjS2p5cUZOZ2lMUTVSMzhSTl8wWnlEempkTEZIN0tEQVNwd3ZYeUpUYTFuUUpsNmVLSUU2SWZkcWg2NFpsZEs": "2026-12-26T06:04:43.728120+00:00",
+  "https://sud.ua/uk/news/ukraine/381406-u-zaporizhzhi-ievreiska-hromada-oholosyla-nadzvychainyi-stan-i-hotuie-evakuatsiiu-do-dnipra": "2026-12-26T06:04:43.728120+00:00",
+  "https://news.rambler.ru/world/57669080-evrei-znayut-tolk-v-evakuatsii-ravviny-zaporozhya-dayut-signal-pora-bezhat/": "2026-12-26T06:04:43.728120+00:00",
+  "https://akzent.zp.ua/sotni-lyudej-prosyat-pro-dopomogu-iz-zaporizhzhya-gotuyut-terminovu-evakuatsiyu-yevrejskoyi-gromady-do-dnipra/": "2026-12-26T06:04:43.728120+00:00",
+  "https://zprz.city/news/view/zaporizhzhya-mozhe-opinitisya-v-izolyatsii-evrejska-gromada-pochala-evakuatsiyu": "2026-12-26T06:04:43.728120+00:00"
  },
  "recent_titles": [
-  "יוסף זיסלס, ממנהיגי יהדות אוקראינה והדיסידנטים, חגג יום הולדת 80",
   "הקהילות היהודיות באוקראינה נערכות לחגיגת חнука בחודש דצמבר 2026",
   "רחפנים שימשו להעברת חנוכיות לחיילים יהודים בקו החזית באוקראינה",
   "החכנקים בכיכר המיידאן: חנוכיית ענק הוצבה בקייב לקראת חג האורים",
@@ -1298,7 +1303,8 @@
   "מרכז באבי יאר השלים דיגיטציה של אלפי תצלומי היסטוריה",
   "מבצע חילוץ דחוף ליהודי זפוריז'יה על רקע הפגזות קשות",
   "הפסקת האש באוקראינה: נמשכים המאמצים לחילוץ יהודי זפוריז'יה",
-  "הקהילה היהודית בזפוריז'יה נערכת לפינוי דחוף עקב ההפגזות"
+  "הקהילה היהודית בזפוריז'יה נערכת לפינוי דחוף עקב ההפגזות",
+  "הקהילה היהודית בזפוריז'יה הכריזה על חירום ונערכת לפינוי דחוף לדנייפרו"
  ],
  "fails": {
   "CBMiswFBVV95cUxOVHVkdFd5NGNOZUZmNXE3ZktnZHB4TUxMQW1jN25rOEtfT1YyQ1JLTVJyNzNGNjAyLWF1SkZFQmthRmd0S2IwbkNNMnpMeVFPOFFCaDdyMXlheU9scjlOQThyYXpZSklKZ2haLTg3WUk0OEM4N0NjN0xxbmcxRTdNejlnOTNiNUVwQ0tBSTEzeTh6cmx0VHN6TTZzUkVFdXZoR2p3OWJRejhKZFJRbTM0Um55TQ": 1,
@@ -1373,7 +1379,8 @@
   "https://www.c14.co.il/article/2002803": 2,
   "https://www.9tv.co.il/item/315594": 1,
   "https://www.048.ua/news/4196822/buv-sirotou-ta-zaginuv-na-fronti-orden-zahisnika-peredali-evrejskij-gromadi-odesi": 2,
-  "https://komersant.ua/yevrejska-gromada-zaporizhzhya-gotuye-terminovu-evakuacziyu-do-dnipra-cherez-rosijski-ataky/": 1
+  "https://komersant.ua/yevrejska-gromada-zaporizhzhya-gotuye-terminovu-evakuacziyu-do-dnipra-cherez-rosijski-ataky/": 1,
+  "https://www.gazeta.ru/army/2026/12/25/long-24069391.shtml": 1
  },
  "alerts": {},
  "heartbeat": "2026-12-26"
